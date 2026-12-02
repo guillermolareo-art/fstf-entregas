@@ -546,7 +546,7 @@ li::marker{color:var(--azul);font-weight:700}
         <tr><td class="tc-nombre" data-label="Bloque">2. Contenido técnico</td><td data-label="Puntos">2,0</td><td data-label="Qué se mira">La ruta elegida en la E2, desarrollada en los apartados 1 a 4: plano y hoja de procesos, comprobación con una tolerancia geométrica, unión y ensayo, lote y coste</td><td data-label="Nota">Equipo</td></tr>
         <tr><td class="tc-nombre" data-label="Bloque">3. Aplicabilidad</td><td data-label="Puntos">3,5</td><td data-label="Qué se mira">Las tres preguntas, con conclusión y medios concretos</td><td data-label="Nota">Equipo</td></tr>
         <tr><td class="tc-nombre" data-label="Bloque">4. Contraste con la IA</td><td data-label="Puntos">1,0</td><td data-label="Qué se mira">Cada uno, su parte a tres IA: dónde no coinciden, verdad / suposición / falso, y fuentes comprobadas (alucinaciones señaladas). Anexo de prompts. El AIAS de cada uno en su documento vivo: se puntúa que esté y que sea cierto, no el nivel</td><td data-label="Nota">Equipo + cada uno</td></tr>
-        <tr><td class="tc-nombre" data-label="Bloque">5. Huella en Jira y Confluence</td><td data-label="Puntos">1,5</td><td data-label="Qué se mira">Tu documento vivo con tu apartado o tu pregunta, escrito con tu cuenta, con historial propio y sin copia-pega · tu tarea dentro del sprint</td><td data-label="Nota">Cada uno</td></tr>
+        <tr><td class="tc-nombre" data-label="Bloque">5. Huella en Jira y Confluence</td><td data-label="Puntos">1,5</td><td data-label="Qué se mira">Tu documento vivo con tu apartado o tu pregunta, escrito con tu cuenta, con historial propio y sin copia-pega · tu tarea dentro del sprint. Se mira que el documento crezca y mejore: <b>0</b> hecho de golpe al final · <b>1</b> algunas revisiones · <b>2</b> se ve cómo evoluciona y se corrige. No se cuentan versiones ni días</td><td data-label="Nota">Cada uno</td></tr>
         <tr><td class="tc-nombre" data-label="Bloque">6. Exposición</td><td data-label="Puntos">1,5</td><td data-label="Qué se mira">Ajuste al tiempo, calidad del contenido y coherencia con lo entregado</td><td data-label="Nota">Equipo</td></tr>
       </tbody>
     </table>
@@ -562,7 +562,9 @@ li::marker{color:var(--azul);font-weight:700}
   </ol>
   <div class="avisos">
     <ul>
-      <li><b>La huella cuenta.</b> No hace falta un mínimo de días (vale uno), pero cada integrante escribe en su página con su cuenta. Un copia-pega en Confluence no es huella: <b>se comprueba con un script</b>.</li>
+      <li><b>La huella cuenta.</b> No hace falta un mínimo de días (vale uno), pero cada integrante escribe en su página con su cuenta. Un copia-pega en Confluence no es huella: <b>se comprueba con un script</b>. Lo que se valora es que tu documento se vea crecer y mejorar, no cuántas versiones tiene.</li>
+      <li><b>En Jira no se borra nada.</b> Una tarea que se descarta se cierra, no se elimina: el tablero es el registro de vuestro trabajo.</li>
+      <li><b>Investigación docente.</b> Los datos de actividad de Jira y Confluence y vuestras declaraciones de uso de IA podrán usarse, siempre de forma agregada y anónima, para estudiar cómo se aprende con IA en la asignatura. No afectan a la nota.</li>
     </ul>
   </div>
 
@@ -637,7 +639,8 @@ li::marker{color:var(--azul);font-weight:700}
   </div>
   <h2>Dónde se declara el AIAS <span class="peso">En tu documento vivo de Confluence, y en ningún otro sitio</span></h2>
   <div class="caja">
-    <p>Cada uno, <b>al final de su documento vivo</b>, junto a su contraste, con esta línea: <b>«AIAS 3 — ChatGPT, Gemini y Claude — para qué las usé y qué corregí»</b>. Un nivel por persona y para su parte. El PDF lo recoge en la tabla de quién ha hecho qué.</p>
+    <p>Cada uno, <b>al final de su documento vivo</b>, junto a su contraste, con esta línea: <b>«AIAS 3 — ChatGPT, Gemini y Claude — para qué las usé y qué corregí»</b>. Un nivel por persona y para su parte.</p>
+    <p>Y debajo, una línea más con una sola respuesta: <b>«Lo que más me aportó: IA generativa / fuentes documentales / debate y coordinación del grupo / Jira y Confluence / otra»</b>. El PDF lo recoge en la tabla de quién ha hecho qué.</p>
     <p>El nivel no sube ni baja la nota: se puntúa que esté y que sea cierto.</p>
   </div>
 
@@ -687,6 +690,7 @@ li::marker{color:var(--azul);font-weight:700}
     <div class="ap-cab"><span class="ap-n">6</span><span class="ap-t">Contraste con la IA y cierre</span></div>
     <div class="ap-c">
       <p>Los contrastes de todos, cada uno con su dueño: su parte a tres IA, discrepancias, verdad / suposición / falso y fuentes comprobadas. Más quién ha hecho qué, nota de alcance y anexo de prompts.</p>
+      <p>Cerradlo con una <b>ficha de contraste</b> breve: las tres IA usadas (modelo y hallazgo relevante de cada una) · el error, contradicción o dato dudoso que encontrasteis · la fuente con la que lo comprobasteis · la conclusión que adoptáis y por qué.</p>
       <p class="fallo"><span>El fallo</span><span>Entregar los prompts sin decir qué hubo que corregir.</span></p>
     </div>
   </div>
@@ -712,12 +716,14 @@ li::marker{color:var(--azul);font-weight:700}
     <li><label><input type="checkbox" id="e3c4"><span>Una tolerancia geométrica como mínimo</span></label></li>
     <li><label><input type="checkbox" id="e3c5"><span>Las tres preguntas de aplicabilidad, contestadas</span></label></li>
     <li><label><input type="checkbox" id="e3c6"><span>Cada uno: su parte a tres IA, con discrepancias y fuentes comprobadas</span></label></li>
-    <li><label><input type="checkbox" id="e3c7"><span>El AIAS de cada uno, al final de su documento vivo</span></label></li>
+    <li><label><input type="checkbox" id="e3c7"><span>El AIAS de cada uno y «lo que más me aportó», al final de su documento vivo</span></label></li>
     <li><label><input type="checkbox" id="e3c8"><span>Anexo de prompts y qué hubo que corregir</span></label></li>
+    <li><label><input type="checkbox" id="e3c19"><span>Apartado 6 cerrado con la ficha de contraste</span></label></li>
     <li><label><input type="checkbox" id="e3c9"><span>Quince páginas de contenido o menos</span></label></li>
     <li><label><input type="checkbox" id="e3c10"><span>Todo firmado en Confluence</span></label></li>
     <li><label><input type="checkbox" id="e3c11"><span>Sprint de la E3 iniciado, con fin el 6 de diciembre</span></label></li>
     <li><label><input type="checkbox" id="e3c12"><span>Una tarea por integrante, con su cuenta y dentro del sprint</span></label></li>
+    <li><label><input type="checkbox" id="e3c20"><span>Ninguna tarea de Jira borrada: las descartadas, cerradas</span></label></li>
     <li><label><input type="checkbox" id="e3c13"><span>Página índice del equipo y un documento vivo por integrante, publicados</span></label></li>
     <li><label><input type="checkbox" id="e3c14"><span>glareo@cud.uvigo.es ve el tablero y todas las páginas</span></label></li>
     <li><label><input type="checkbox" id="e3c15"><span>Diapositivas de la exposición en un PDF aparte, en Moovi antes del 22 de noviembre</span></label></li>
